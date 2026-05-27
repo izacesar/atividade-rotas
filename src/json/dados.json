@@ -1,0 +1,56 @@
+[	
+{
+	"id":1,
+	"img": "/assets/participantes/p1.jpg",
+	"descricao": "Lorelai Gilmore"
+},
+
+{
+	"id":2,
+	"img": "/assets/participantes/p2.jpg",
+	"descricao": "Rory Gilmore"
+
+},
+{
+	"id":3,
+	"img": "/assets/participantes/p3.jpg",
+	"descricao": "Luke Danes"
+},
+{
+	"id":4,
+	"img": "/assets/participantes/p4.jpg",
+	"descricao": "Michel Gerard"
+},
+{
+	"id":5,
+	"img": "/assets/participantes/p5.jpg",
+	"descricao": "Paris Geller"
+
+},
+{
+	"id":6,
+	"img": "/assets/participantes/p6.jpg",
+	"descricao": "Emily Gilmore"
+},
+{
+	"id":7,
+	"img": "/assets/participantes/p7.jpg",
+	"descricao": "Richard Gilmore"
+},
+{
+	"id":8,
+	"img": "/assets/participantes/p8.jpg",
+	"descricao": "Laine Kim"
+},
+{
+	"id":9,
+	"img": "/assets/participantes/p9.jpg",
+	"descricao": "Sookie St James"
+},
+{
+	"id":10,
+	"img": "/assets/participantes/p10.jpg",
+	"descricao": "Paul Anka"
+}
+
+]

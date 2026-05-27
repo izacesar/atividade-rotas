@@ -1,11 +1,11 @@
 import MenuLink from "../MenuLink/MenuLink";
-import styles from "./Menu.module.css";
-
+import styles from "./menu.module.css";
+import logo from "../../assets/logomaxtonhall.png"
 
 const Menu = () => {
   return (
-    <header>
-        <img src="" alt="" />
+    <header className={styles.cabecalho}>
+       <img className={styles.logo} src={logo} alt="logo fundo" />
       <nav className={styles.navegacao}>
         <MenuLink to="/">Home</MenuLink>
         <MenuLink to="/rotacao">Sala Rotação</MenuLink>
